@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "allow-ads-popup-blocker-by-zeeshan",
+  "version": "1.1",
+  "description": "Removes anti-adblock popups (fc-ab-root). Developed by https://github.com/mzeeshanzafar28",
+  "author": "mzeeshanzafar28",
+  "homepage_url": "https://github.com/mzeeshanzafar28",
+  "icons": {
+    "16": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_start"
+    }
+  ]
+}
